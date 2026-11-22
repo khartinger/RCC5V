@@ -104,10 +104,10 @@ Bei jeder &Auml;nderung am Programm sollte die Programmversion in der Konfigurat
 Der Inhalt von `VERSION_99` wird als Antwort auf eine MQTT-GET-Anfrage angezeigt. Bei der Standard-Themenbasis `rcc/demo2` lautet der Befehl beispielsweise:
 
 ```sh
-mosquitto_pub -h 192.0.2.10 -t rcc/demo2/get -m version
+mosquitto_pub -h 10.1.1.1 -t rcc/demo2/get -m version
 ```
 
-`192.0.2.10` ist eine Beispieladresse aus dem Dokumentationsbereich und muss durch die Adresse des eigenen MQTT-Brokers ersetzt werden. Falls die Themenbasis zuvor geändert und gespeichert wurde, muss auch das GET-Thema entsprechend angepasst werden.
+`10.1.1.1` ist eine Beispieladresse aus dem Dokumentationsbereich und muss durch die Adresse des eigenen MQTT-Brokers ersetzt werden. Falls die Themenbasis zuvor geändert und gespeichert wurde, muss auch das GET-Thema entsprechend angepasst werden.
 
 Der Inhalt von `VERSION_99_1` wird beim Start f&uuml;r eine Sekunde in der letzten Zeile des Displays angezeigt und sollte nicht l&auml;nger als 21 Zeichen (`SCREEN_LINE_LEN`) sein.   
 

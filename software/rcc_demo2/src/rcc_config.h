@@ -18,8 +18,8 @@
 #define  DEBUG_99_SHOW_ALL  false           // true OR false
 
 //_______program version________________________________________
-constexpr char VERSION_99[] = "2026-11-20 rcc_demo2";
-constexpr char VERSION_99_1[] = "Version 2026-11-20";
+constexpr char VERSION_99[] = "2026-11-21 rcc_demo2";
+constexpr char VERSION_99_1[] = "Version 2026-11-21";
 
 //_______Network data___________________________________________
 #define _USE_WIFI_      true

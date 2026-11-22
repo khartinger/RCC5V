@@ -9,14 +9,10 @@
 // The IO pins for control and feedback each have the same 
 // pin number.
 //
-// 1. DCC 11, IO expander pin 0: Decoupler (uncoupler)
-// 2. DCC 21, IO expander pin 1,2: Two-way switch 
-//    (with limit switch)
-// 3. DCC 31,32, IO expander pin 3,4,5: Three-way switch
-//    (with limit switching)
-// 4. DCC 41, IO expander pin 6: Disconnectable track
-// 5. DCC 51, IO expander pin 7: Flashing light
-// 6. DCC 61, IO expander #3 pin 0,1: Puls 2
+// 1. DCC 61: IO expander pin 0,1: track voltage switch + indicator
+// 2. DCC 71: IO expander pin 2,3: V/I indicator
+// 3. DCC 81,82 Pulse1 (2x)
+// 4. DCC 91 Pulse2 (set/reset)
 //
 // The switching status of the components is shown 
 // on a 1.54” OLED display.
@@ -48,27 +44,15 @@
 //
 // Electrical components
 // The electrical components depend on what you want to test.
-// Example three-way crossover:
-// 1. a three-way crossover with limit switching   
-// 2. self-assembly block “RW_5V_W3” consisting of the two 
-//    circuit boards `RW_5V_W3_STRG` and `RW_5V_W3_LED`
-//    for controlling the points with 5V   
-// 3. a transformer with 16V alternating voltage (V+, V-)
-// 4. a DCC source for sending turnout commands (e.g. Roco 
-//    MultiMAUS with digital amplifier 10764 and 
-//    power supply 10850)
-// 5. a 5V power supply   
+// See blocktester # 2
 //
 // Class SimpleMqtt extends class PubSubClient for easy use.
 // All commands of the PubSubClient class can still be used.
 // Note: When PubSubClient lib is installed,
 //       delete PubSubClient files in directory src/simplemqtt
 // Important: Example needs a MQTT-broker!
-// Based on rcc_demo1a
-// Created by Karl Hartinger, August 15, 2026
+// Created by Karl Hartinger, November 21, 2026
 // Changes:
-// 2026-08-30 Add PCF8574::getIoByte()
-// 2026-09-13 Add TUI-Component
 // Released into the public domain.
 
  //#define D1MINI          1              // ESP8266 D1mini +pro

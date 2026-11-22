@@ -44,9 +44,20 @@ void initHardwareAccess2(Screen154 &screen_) {
  * or -1 if there was no change or only a blink component has changed
  */
 int updateInputValues() {
+ static bool aBlinkStatus[RCOMP_NUM]={false};
  int iReturn=-1;                            // no changes
  //------update input values------------------------------------
  for(int i=0; i<RCOMP_NUM; i++) {           // for all components
+  //.....Special Case: Flashing Light...........................
+  if(aRcomp[i].type==RC_TYPE_BL) {
+   bool isBlinking=(aRcmd[i].iCmd==CMD_BLINK);
+   if(isBlinking!=aBlinkStatus[i]) {
+    aBlinkStatus[i]=isBlinking;
+    String s2=String(aRcomp[i].dcc);
+    client.simpleMqttDo("get", s2, s2);
+   }
+   continue;
+  }
   //.....read input values......................................
   int iBitsBA=0;                            // help value
   int iIOEx=aRcomp[i].inPCF;                // number of expander
