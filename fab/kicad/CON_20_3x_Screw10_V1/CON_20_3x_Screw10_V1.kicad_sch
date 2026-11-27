@@ -5,7 +5,7 @@
 	(uuid "4710cfb3-dbde-4b81-9061-2b5520599108")
 	(paper "A4")
 	(title_block
-		(date "2026-10-21")
+		(date "2026-10-06")
 	)
 	(lib_symbols
 		(symbol "Mechanical:MountingHole"
@@ -1074,7 +1074,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CON_20_3x_Screw10_V1\n2026-10-21"
+	(text "CON_20_3x_Screw10_V1\n2026-10-06"
 		(exclude_from_sim no)
 		(at 168.91 132.842 0)
 		(effects

@@ -96,7 +96,7 @@
 	(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
 		(layer "F.Cu")
 		(uuid "03594055-873a-4dcf-8b42-d2f47804fb7d")
-		(at 120.95 77.23)
+		(at 120.95 76.73)
 		(descr "Mounting Hole 2.7mm, M2.5, DIN965")
 		(tags "mounting hole 2.7mm m2.5 din965")
 		(property "Reference" "H4"
@@ -1159,7 +1159,7 @@
 	(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
 		(layer "F.Cu")
 		(uuid "6506618e-600d-4fe3-8d16-dba16323b0c3")
-		(at 120.95 47.23)
+		(at 120.95 47.73)
 		(descr "Mounting Hole 2.7mm, M2.5, DIN965")
 		(tags "mounting hole 2.7mm m2.5 din965")
 		(property "Reference" "H3"
@@ -1977,7 +1977,7 @@
 	(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
 		(layer "F.Cu")
 		(uuid "71bd7cba-9e62-4713-a2b8-dc51d16f67c6")
-		(at 94.95 47.23)
+		(at 94.95 47.73)
 		(descr "Mounting Hole 2.7mm, M2.5, DIN965")
 		(tags "mounting hole 2.7mm m2.5 din965")
 		(property "Reference" "H1"
@@ -2795,7 +2795,7 @@
 	(footprint "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
 		(layer "F.Cu")
 		(uuid "dc7a1ec4-ff10-4df6-9fb8-7a79e2f4b989")
-		(at 94.95 77.23)
+		(at 94.95 76.73)
 		(descr "Mounting Hole 2.7mm, M2.5, DIN965")
 		(tags "mounting hole 2.7mm m2.5 din965")
 		(property "Reference" "H2"
@@ -3160,8 +3160,8 @@
 		)
 	)
 	(gr_rect
-		(start 72.95 44.23)
-		(end 139.95 80.23)
+		(start 72.95 44.73)
+		(end 139.95 79.73)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -3170,7 +3170,7 @@
 		(layer "Edge.Cuts")
 		(uuid "6f177f55-8dbf-4dde-ad3a-33ef73e53187")
 	)
-	(gr_text "CON_20_3x_Screw10_V1  261021 KH"
+	(gr_text "CON_20_3x_Screw10_V1  261004KH"
 		(at 133.604 75.946 90)
 		(layer "F.Cu")
 		(uuid "0133e8b1-4fc7-4406-82c4-20a563d5699b")
@@ -3183,7 +3183,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "CON_20_3x_Screw10_V1  261021KH"
+	(gr_text "CON_20_3x_Screw10_V1  261004KH"
 		(at 133.604 48.514 90)
 		(layer "B.Cu")
 		(uuid "a046f7a9-62d5-4022-8408-32a2acc4bb5f")
@@ -3209,7 +3209,7 @@
 			(justify left top mirror)
 		)
 	)
-	(gr_text "CON_20_3x_\nScrew10_V1\n261021 KH"
+	(gr_text "CON_20_3x_\nScrew10_V1\n261006 KH"
 		(at 86.868 65.532 0)
 		(layer "F.SilkS")
 		(uuid "6f6d2d72-b6a6-4d35-90dc-a919c761d9d5")
@@ -3482,7 +3482,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "CON_20_3x_\nScrew10_V1\n261021 KH"
+	(gr_text "CON_20_3x_\nScrew10_V1\n261006 KH"
 		(at 94.488 65.532 0)
 		(layer "B.SilkS")
 		(uuid "70974054-43cb-4ebd-84f6-ca743252ba51")
