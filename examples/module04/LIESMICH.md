@@ -1,6 +1,6 @@
 <a name="up"></a>
 <table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
-<h1>Modul 04: Viertelkreis R2</h1><b><big>Kleinstmöglicher Modul für Viertelkreis mit Radius R2 Gleisen.</big></b><br>  
+<h1>Modul 04: Viertelkreis R2</h1><b><big>Kleinster Modul für Viertelkreis mit Radius R2 Gleisen.</big></b><br>  
 Stand: 28.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;
 <a href="README.md">→ English version</a>
@@ -9,7 +9,13 @@ Stand: 28.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a name="x10"></a>   
 
 # 🛠️ Worum geht es?
-Diese Anleitung beschreibt den Bau des N-Spur-Gleis-Moduls M04 „Viertelkreis R2“. Um die kleinstmögliche Modulgröße von 35 cm x 35 cm zu erreichen, werden ausschließlich Schienen des Radius R2 (225,6 mm) verwendet.  
+Diese Anleitung beschreibt den Bau des N-Spur-Gleis-Moduls M04 „Viertelkreis R2“. Dabei werden drei Ziele verfolgt:  
+* Möglichst geringe Baugröße  
+* Verwendung von 3D-gedruckten Teilen  
+* Bau des Rahmens auch ohne 3D-Druck-Teile  
+
+➤ Um die kleinstmögliche Modulgröße von 35 cm x 35 cm zu erreichen, werden ausschließlich Schienen des Radius R2 (225,6 mm) verwendet.  
+➤ Statt der 3D-Druckteile kann 10 mm dickes Sperrholz verwendet werden. 
 
 Das Bild zeigt das technisch fertige Modul ohne Landschaftsgestaltung.  
 
@@ -28,6 +34,8 @@ _Bild 1: Rahmen mit Grundplatte und Gleisen._
 | Bedienelemente mit Rückmeldung | <b><i>Wenn gewünscht:</i></b><br>1x OLED-Display und Taster <br> 1x Fahrstromerkennung mit Abschaltemöglichkeit (Block TUI, DCC 41) |   
 | WLAN           | SSID: &nbsp; &nbsp; &nbsp; `Raspi11` <br> Passwort: `12345678` |   
 | MQTT: IP-Adresse des Brokers (Host) | `10.1.1.1` |   
+
+<a name="TableOfContents"></a>   
 
 # Inhaltsverzeichnis   
 * [1. Vorbereitung und Einkauf](#x10)   
