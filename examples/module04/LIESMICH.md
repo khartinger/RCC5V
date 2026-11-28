@@ -97,4 +97,52 @@ _Bild 4: Gleisplan_
 - Dunkelgraue Dreiecke: Gleisisolierungen (Isolierschuhe)
 - Braune und rote Kreise: Fahrstromeinspeisungen
 
+
+<a name="x12"></a>   
+
+## 1.2 Schienenkauf - St&uuml;ckliste
+Zum Bau des Moduls werden folgende Gleise und Zubeh&ouml;r ben&ouml;tigt:   
+| Anzahl | Nummer | Name | Euro/Stk | Euro |   
+| :---: | :---: | :--- |  ---: |  ---: |   
+| 2 | 9125 | Bogen Radius 225,6mm, Winkel 45° (R2) | 4,40 | 8,80 |   
+| 1 | 9403 | Isolierschienenverbinder | 6,90 | 6,90 |   
+| 1 | 22217 | 2-poliges Anschlusskabel | 4,90 | 4,90 |   
+   
+Gesamtkosten 2026: ca. 21 Euro   
+
+<a name="x13"></a>   
+
+## 1.3 Rahmen
+### 1.3.1 Modulrahmen
+
+Der 35 x 35 cm² große Modulrahmen ist 6 cm hoch und besteht aus zwei Seitenteilen ("Ost" und "West"), sechs Längsteilen sowie einer Querstrebe. Die Geländeplatte wird in den Rahmen eingelegt.
+Die Teile des Rahmens können entweder aus Holz hergestellt oder mit dem 3D-Drucker gedruckt werden. Auch eine gemischte Bauweise ist möglich.
+
+### 1.3.2 Holzkauf für Modul 35 x 35 cm²
+
+__Pappelsperrholz 10 mm__   
+| St&uuml;ck | Abmessung     | Kurzbezeichnung | Verwendung             |   
+|:-----:|:-------------:|:--------:|:-----------------------|   
+|   1   | 330 x 330 mm² |     -    | Gel&auml;nde-Grundplatte    |   
+
+> __*Für Holzrahmen*__:  
+> __Pappelsperrholz 10 mm__  
+> | Stück | Abmessung     | Kurzbezeichnung | Verwendung             |   
+> |:-----:|:-------------:|:---------------:|:-----------------------|   
+> |   2   | 250 x **70** mm²  | Ra1, Ra5 | Rahmen Anschlussstellen |   
+> |   2   | 253,8 x 60 mm² | Ra2, Ra4 | Rahmen außen, gerade |  
+> |   1   | 127,8 x 60 mm² | Ra3 | Rahmen außen, schräg |  
+> |   2   | 55 x 60 mm² | Ra6, Ra8 | Rahmen innen, gerade |  
+> |   1   | 69,5 x 60 mm² | Ra7 | Rahmen innen, schräg |  
+> |   1   | 300 x **50** mm² | Ri1 | Querstrebe (innen, schräg) |  
+
+__*3D-Druck*__:  
+Ist die Grundfläche des 3D-Druckers größer als 350 x 350 mm², so könnte man den Modulrahmen direkt drucken. In diesem Beispiel wir der Rahmen aber in Standard-3D-Teile und "Sonderteile" zerlegt.  
+Alle benötigten Freecad-Dateien befinden sich im Unterverzeichnis `3d/fcstd`.  
+
+| Stück | Verwendung | 3D-Datei |  
+|:-----:|:----------:|:--------:|  
+|   2   | Anschlussrahmen | [frame_side_single-track_261013.FCStd](./3d/fcstd/frame_side_single-track_261013.FCStd) |  
+
+
 [Zum Seitenanfang](#up)
