@@ -1,10 +1,10 @@
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
-Letzte &Auml;nderung: 17.2.2025 <a name="up"></a><br>   
-<h1>Bau des Moduls 12 "Ausweichstelle und Abstellgleis"</h1>
-<a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
-</td></tr></table>   
-
-[Hier geht es direkt zur Inhalts&uuml;bersicht](#x05)   
+<a name="up"></a>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<h1>Modul 12: "Ausweichstelle und Abstellgleis"</h1><b><big>Anleitung zum Bau eines N-Spur-Gleis-Moduls.</big></b><br>  
+Stand: 28.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
+<a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;
+<a href="README.md">→ English version</a>
+</td></tr></table>
 
 # &Uuml;bersicht
 Diese Anleitung beschreibt den Bau eines 100 x 25 cm² gro&szlig;en N-Spur-Gleis-Moduls M12 „Ausweichstelle und Abstellgleis“. Das Bild zeigt das technisch fertige Modul ohne Landschaftsgestaltung. An der Forderfront erkennt man die Bedien- und Anzeigeelemente f&uuml;r den Handbetrieb.   
@@ -27,6 +27,7 @@ _Bild 1: Rahmen mit Grundplatte und Gleisen._
 | Sonstiges | * Einfaches Verbinden mit anderen Modulen durch ausziehbare Gleise an den Segment-Enden |   
 
 <a name="x05"></a>   
+<a name="TableOfContents"></a>   
 
 # Inhaltsverzeichnis   
 * [1. Vorbereitung und Einkauf](#x10)   
