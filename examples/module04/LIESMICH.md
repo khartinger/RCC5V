@@ -144,5 +144,4 @@ Alle benötigten Freecad-Dateien befinden sich im Unterverzeichnis `3d/fcstd`.
 |:-----:|:----------:|:--------:|  
 |   2   | Anschlussrahmen | [frame_side_single-track_261013.FCStd](./3d/fcstd/frame_side_single-track_261013.FCStd) |  
 
-
 [Zum Seitenanfang](#up)
