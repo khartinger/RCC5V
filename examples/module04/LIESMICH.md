@@ -54,20 +54,47 @@ _Bild 1: Rahmen mit Grundplatte und Gleisen._
 # 1. Vorbereitung und Einkauf
 ## 1.1 Entwurf des Gleisplans
 ### 1.1.1 Allgemeines zu Gleisplänen
-Beim Erstellen eines Gleisplans sind zwei Dinge zu beachten: das Lichtraumprofil und die Höhe des Gleisaufbaus.   
-Das __Lichtraumprofil__ gibt an, wieviel Platz (vor allem von langen Waggons) neben dem Gleis benötigt wird. Dies ist vor allem bei engen Radien wichtig.   
-Für den Radius R2 benötigt man eine Gesamt-Gleisbreite von 27 + 2 · 7 = 41 mm.   
-![Lichtraumprofil](/images/300_lichtraumprofil.png "Lichtraumprofil")   
-_Bild 2: Lichtraumprofil_   
 
-Die __Höhe des Gleisaufbaus__ (Bahnkörper) ist für die Landschaftsgestaltung und bei mehrstöckigen Anlagen oder Tunnels wichtig. Man kann verschiedene Ebenen unterscheiden.   
-* E0 . . . . . Oberkante der Basisplatte (= 6 cm über einer Tischplatte). Auf dieser Ebene werden der Bahndamm und, darauf aufbauend, das Schotterbett aufgesetzt.   
-* E5 . . . . . Oberkante des Bahndamms. Auf dieser Ebene setzt das Schotterbett auf.   
-* E8 . . . . . Auf dieser Ebene liegt das Modellgleis. Hier werden auch Modell-Bahnsteige und Bahnhöfe platziert. In der Realität gibt es diese Ebene eigentlich nicht, da sie mitten in der Höhe des Schotterbettes liegt.   
-* E10 . . . . . Oberkante des Schotterbettes bzw. Unterkante des Gleises.   
-* E12 . . . . . Oberkante des Gleises. Straßen für Bahnübersetzungen sollten dieses Niveau haben, wobei Bahnübergang-Bausätze oft eine Art "Rampe" bzw. Auffahrt haben, weil die Bausätze üblicherweise auf Ebene E8 platziert werden.   
+Beim Erstellen eines Gleisplans sind zwei Punkte besonders wichtig:
 
-![Aufbau Bahnkörper](/images/300_aufbau_bahnkoerper.png "Aufbau Bahnkörper")   
-_Bild 3: Aufbau des Bahnkörpers_   
+- **Lichtraumprofil:** Es beschreibt den Platzbedarf neben dem Gleis, insbesondere für lange Waggons. Das ist vor allem bei engen Gleisradien zu beachten.
+
+  Beim Radius R2 wird beispielsweise eine Gesamt-Gleisbreite von `27 + 2 × 7 = 41 mm` benötigt.
+
+  ![Lichtraumprofil](/images/300_lichtraumprofil.png "Lichtraumprofil")  
+  _Bild 2: Lichtraumprofil_  
+
+- **Höhe des Gleisaufbaus (Bahnkörper):** Sie ist wichtig für die Landschaftsgestaltung sowie bei mehrstöckigen Anlagen und Tunneln.
+
+  Für den Gleisaufbau werden folgende Höhenebenen verwendet:
+
+  | Ebene | Beschreibung |
+  |---|---|
+  | **E0** | Oberkante der Basisplatte (6 cm über der Tischplatte). Darauf wird der Bahndamm aufgebaut. |
+  | **E5** | Oberkante des Bahndamms. Auf dieser Ebene liegt das Schotterbett. |
+  | **E8** | Höhe des Modellgleises. Auf dieser Ebene werden auch Bahnsteige und Bahnhöfe platziert. Die Ebene liegt innerhalb des Schotterbetts und hat daher kein direktes Vorbild in der Realität. |
+  | **E10** | Oberkante des Schotterbetts bzw. Unterkante des Gleises. |
+  | **E12** | Oberkante des Gleises. Straßen an Bahnübergängen sollten diese Höhe erreichen. Viele Bahnübergang-Bausätze werden allerdings auf E8 montiert und benötigen deshalb eine entsprechende Auffahrt. |
+
+  ![Aufbau Bahnkörper](/images/300_aufbau_bahnkoerper.png "Aufbau Bahnkörper")  
+  _Bild 3: Aufbau des Bahnkörpers_  
+
+### 1.1.2 Entwurf des Gleisplans
+
+Der Gleisplan wird in zwei Schritten erstellt:
+
+1. **Grundplanung:** Zunächst wird der Gleisverlauf so entworfen, dass er den gewünschten Anforderungen entspricht.
+2. **Elektrische Anschlüsse:** Anschließend werden die Positionen der Stromversorgung und der Gleisisolierungen festgelegt.
+
+   Dabei kann es notwendig sein, Gleise zu teilen, um beispielsweise zweipolige Anschlusskabel (Fleischmann 22217) oder Isolierschienenverbinder (Fleischmann 9403) einzubauen.
+
+Der folgende Gleisplan wurde mit dem Programm [AnyRail](https://www.anyrail.com/) erstellt.
+
+![M04 Gleisplan](./images/300_m04_gleisplan.png "M04 Gleisplan")  
+_Bild 4: Gleisplan_  
+
+**Zeichenerklärung:**
+- Dunkelgraue Dreiecke: Gleisisolierungen (Isolierschuhe)
+- Braune und rote Kreise: Fahrstromeinspeisungen
 
 [Zum Seitenanfang](#up)
