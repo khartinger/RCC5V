@@ -9,7 +9,7 @@ Stand: 28.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a name="x10"></a>   
 
 # 🛠️ Worum geht es?
-Diese Anleitung beschreibt den Bau des N-Spur-Gleis-Moduls M04 „Viertelkreis R2“. Um die kleinstmögliche Modulgröße von 35 cm x 35 cm zu erreichen, werden ausschließlich Schienen des Radius R2 (225,6 mm) verwendet.  
+Diese Anleitung beschreibt den Bau des N-Spur-Gleis-Moduls M04 „Viertelkreis R2“. Um die kleinstmögliche Modulgröße von 35 cm x 35 cm zu erreichen, werden nur Schienen des Radius R2 (225,6 mm) verwendet.  
 
 Das Bild zeigt das technisch fertige Modul ohne Landschaftsgestaltung.  
 
@@ -22,9 +22,9 @@ _Bild 1: Rahmen mit Grundplatte und Gleisen._
 | Modulgröße     | 35 x 35 cm²                                       |   
 | Gleismaterial  | Fleischmann Spur-N-Gleis mit Schotterbett |   
 | Gleisbild      | Viertelkreis R2 |   
-| Elektrischer Anschluss | 2x 25-poliger SUB-D-Stecker (entsprechend NEM 908D, je 1x WEST und OST) <br> 2x 20-poliger Stecker |   
+| Elektrischer Anschluss | 2x 25-poliger SUB-D-Stecker (nach NEM 908D, je 1x WEST und OST) <br> 2x 20-poliger Stecker |   
 | Fahrstrom     | Analog- oder DCC-Betrieb |   
-| Steuerung der Schaltkomponenten | <b><i>Wenn vorhanden:</i></b><br> * Händisch direkt an der Modulvorderseite <br> * über DCC <br> * durch MQTT-Nachrichten (über WLAN) |   
+| Steuerung der Schaltkomponenten | <b><i>Falls Schaltkomponenten vorhanden sind:</i></b><br> * Händisch direkt an der Modulvorderseite <br> * über DCC <br> * durch MQTT-Nachrichten (über WLAN) |   
 | Bedienelemente mit Rückmeldung | <b><i>Wenn gewünscht:</i></b><br>1x OLED-Display und Taster <br> 1x Fahrstromerkennung mit Abschaltemöglichkeit (Block TUI, DCC 41) |   
 | WLAN           | SSID: &nbsp; &nbsp; &nbsp; `Raspi11` <br> Passwort: `12345678` |   
 | MQTT: IP-Adresse des Brokers (Host) | `10.1.1.1` |   
