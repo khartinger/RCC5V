@@ -97,7 +97,6 @@ _Bild 4: Gleisplan_
 - Dunkelgraue Dreiecke: Gleisisolierungen (Isolierschuhe)
 - Braune und rote Kreise: Fahrstromeinspeisungen
 
-
 <a name="x12"></a>   
 
 ## 1.2 Schienenkauf - St&uuml;ckliste
@@ -132,8 +131,8 @@ __Pappelsperrholz 10 mm__
 > |   2   | 250 x **70** mm²  | Ra1, Ra5 | Rahmen Anschlussstellen |   
 > |   2   | 253,8 x 60 mm² | Ra2, Ra4 | Rahmen außen, gerade |  
 > |   1   | 127,8 x 60 mm² | Ra3 | Rahmen außen, schräg |  
-> |   2   | 55 x 60 mm² | Ra6, Ra8 | Rahmen innen, gerade |  
 > |   1   | 69,5 x 60 mm² | Ra7 | Rahmen innen, schräg |  
+> |   2   | 55 x 60 mm² | Ra6, Ra8 | Rahmen innen, gerade |  
 > |   1   | 300 x **50** mm² | Ri1 | Querstrebe (innen, schräg) |  
 
 __*3D-Druck*__:  
@@ -143,5 +142,10 @@ Alle benötigten Freecad-Dateien befinden sich im Unterverzeichnis `3d/fcstd`.
 | Stück | Verwendung | 3D-Datei |  
 |:-----:|:----------:|:--------:|  
 |   2   | Anschlussrahmen | [frame_side_single-track_261013.FCStd](./3d/fcstd/frame_side_single-track_261013.FCStd) |  
+
+
+
+![M04 Schräge Rahmenteile](./images/300_m04_frame_cross_dim.png "M04 Schräge Rahmenteile")  
+_Bild .: Abmessungen der schrägen Rahmenteile_  
 
 [Zum Seitenanfang](#up)
