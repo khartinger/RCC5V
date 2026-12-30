@@ -192,9 +192,9 @@ Weiters werden 3 + 2x2 + 3 + 4x5 = 30 LED-Fassungen ben&ouml;tigt.
 _Bild 8: LED-Fassungen_   
 
 ### 1.4.4 I²C-Expander
-* 4x [PCF8574 I/O-Expander (Adresse 0x20 bis 0x23)](/fab/rcc0_start/LIESMICH.md#34)   
-* 3x [Halterung 20 mm f&uuml;r I/O-Expander](/fab/rcc3_i2c/LIESMICH.md#20)   
-* 1x [Halterung mit Abschlusswiderst&auml;nden](/fab/rcc3_i2c/LIESMICH.md#60)   
+* 4x [PCF8574 I/O-Expander (Adresse 0x20 bis 0x23)](/fab/rcc0_start/LIESMICH.md#x34)   
+* 3x [Halterung 20 mm f&uuml;r I/O-Expander](/fab/rcc3_i2c/LIESMICH.md#x20)   
+* 1x [Halterung mit Abschlusswiderst&auml;nden](/fab/rcc3_i2c/LIESMICH.md#x60)   
 
 ![M12_I2C_IO](./images/300_m12_i2c_io.png "M12_I2C_IO")   
 _Bild 9: I²C-I/O-Expander f&uuml;r das M12-Modul_   

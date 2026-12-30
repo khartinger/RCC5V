@@ -1,4 +1,4 @@
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Last modified: 2025-02-17 <a name="up"></a><br>   
 <h1>Construction of module 12 “passing siding and siding”</h1>
 <a href="LIESMICH.md">==> Deutsche Version</a>&nbsp; &nbsp; &nbsp; 
@@ -171,7 +171,7 @@ The following switching blocks are required to control the switching components:
 In addition, 30 LED sockets are required.   
 
 ### 1.4.4 I²C expander
-* 4x [PCF8574 I/O expander](/fab/rcc0_start/README.md#34)   
+* 4x [PCF8574 I/O expander](/fab/rcc0_start/README.md#x34)   
 
 ### 1.4.5 Wiring
 The following additional boards are useful for connecting the switching components:   

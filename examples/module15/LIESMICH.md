@@ -419,7 +419,10 @@ Dieser Test dient zur Kontrolle, ob der Modul zu bereits bestehenden Modulen daz
 
 ## 7.1 Minimale Landschaftsgestaltung
 Die einfachste "Landschaftsgestaltung" besteht darin, den Rand der Gleise einzuschottern und das Gel&auml;nde mit gr&uuml;ner Farbe zu bemalen. Nimmt man verschiedene Gr&uuml;n- und Gelbt&ouml;ne, so ist das Ergebnis durchaus brauchbar.   
+
+<!-- TODO: Bild ergänzen!
 ![M15: Bemalte Grundplatte](./images/300_m15_painted.png "M15: Bemalte Grundplatte")   
+-->
 
 Im n&auml;chsten Schritt k&ouml;nnte man Grasflocken und B&auml;ume aufbringen oder Gebäude etc. hinzuf&uuml;gen. Das &Uuml;bermalen der gr&uuml;nen Farbe ist dabei kein Problem....   
 

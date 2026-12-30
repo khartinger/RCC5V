@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 <h1>rcc_demo1m an eigene Bedürfnisse anpassen</h1><b><big>Einfache Anleitung für die Demo-Software zur Steuerung von Modellbahn-Komponenten</big></b><br>
 Stand: 21.11.2026 &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a> &nbsp; &nbsp; &nbsp; &nbsp;
@@ -20,6 +20,8 @@ Für die meisten Anpassungen genügen diese Dateien:
 Die ausgewählte Anzeigesprache steht in `src/rcc_demo1m.cpp` (`LANGUAGE` ist `'d'` für Deutsch oder `'e'` für Englisch). Das Hauptprogramm muss für normale Konfigurationsänderungen nicht umgeschrieben werden.
 
 Diese Anleitung erklärt die üblichen Änderungen. Für technische Hintergründe und ein vollständiges Beispiel zum Hinzufügen einer Komponente siehe [DETAILS_D.md](./DETAILS_D.md), insbesondere [Kapitel 3](./DETAILS_D.md#x30) und [Kapitel 10](./DETAILS_D.md#x100).
+
+<a name="TableOfContents"></a>
 
 ## Inhaltsverzeichnis
 

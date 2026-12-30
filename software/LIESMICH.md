@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 <h1>RCC – Software</h1><b><big>ESP32-Software zur Steuerung von Modellbahn-Komponenten</big></b><br>  
 Stand: 15.8.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

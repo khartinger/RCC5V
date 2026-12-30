@@ -1,4 +1,4 @@
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Letzte &Auml;nderung: 7.6.2025 <a name="up"></a><br>   
 <h1>Bau des Moduls 13 "Kehrschleife West"</h1>
 <a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
@@ -646,7 +646,7 @@ _Bild 43: Bedienelemente der Schaltbl&ouml;cke._
 <a name="x45"></a>   
 
 ## 4.5 Hardware f&uuml;r die DCC- und MQTT-Steuerung
-Die DCC- und MQTT-Steuerung erfolgen &uuml;ber den Mikrocontroller ESP32 (&micro;C). Dazu schaltet der &micro;C &uuml;ber den I²C-Bus und die I/O-Pins von [I²C-PCF8574-I/O-Platinen](/fab/fcc3_i2c/LIESMICH.md) (kurz "I/O-Platinen") die Schaltbl&ouml;cke genau so, als ob man die Taster auf den Bl&ouml;cken dr&uuml;cken w&uuml;rde. Gleichzeitig erh&auml;lt der &micro;C &uuml;ber die I/O-Platinen die gleiche R&uuml;ckmeldung, die auch mit den LEDs der Bl&ouml;cke angezeigt wird.   
+Die DCC- und MQTT-Steuerung erfolgen &uuml;ber den Mikrocontroller ESP32 (&micro;C). Dazu schaltet der &micro;C &uuml;ber den I²C-Bus und die I/O-Pins von [I²C-PCF8574-I/O-Platinen](/fab/rcc3_i2c/LIESMICH.md) (kurz "I/O-Platinen") die Schaltbl&ouml;cke genau so, als ob man die Taster auf den Bl&ouml;cken dr&uuml;cken w&uuml;rde. Gleichzeitig erh&auml;lt der &micro;C &uuml;ber die I/O-Platinen die gleiche R&uuml;ckmeldung, die auch mit den LEDs der Bl&ouml;cke angezeigt wird.   
 Die Signale der Schaltbl&ouml;cke sind auf dem Stecker J4 verf&uuml;gbar.   
 ![Pins_J4_Stecker](/images/200_J4_pins.png "Pins_J4_Stecker")   
 _Bild 44: Allgemeine Pinbelegung des J4-Steckers (Datenleitungen)_   
@@ -942,7 +942,7 @@ Je nach DCC-Eingabeger&auml;t k&ouml;nnen die gleichen Aktionen wie mit MQTT dur
 ## 6.5 Automatischer Modul-Test mit MQTT-Skript
 Hinweise zu MQTT-Nachrichten findet man unter [https://github.com/khartinger/RCC5V/blob/main/software/mqtt/LIESMICH.md](https://github.com/khartinger/RCC5V/blob/main/software/mqtt/LIESMICH.md)   
 Zum Testen des Skripts muss ein MQTT-Broker auf einem Rechner mit der IP 10.1.1.1 laufen und Modul 13 muss eingeschaltet und mit dem WiFi verbunden sein.   
-Das folgende Windows-Skript [`m13_test.md`](/software/mqtt/batch/m13_test.md) schaltet die Dreiwegweiche zweimal um, bet&auml;tigt den Entkuppler und schaltet den Fahrstrom des Abstellgleises f&uuml;r eine Sekunde ein und dann aus.   
+Das folgende Windows-Skript [`m13_test.bat`](/software/mqtt/batch/m13_test.bat) schaltet die Dreiwegweiche zweimal um, bet&auml;tigt den Entkuppler und schaltet den Fahrstrom des Abstellgleises f&uuml;r eine Sekunde ein und dann aus.   
 ```   
 @echo off
 setlocal enabledelayedexpansion
@@ -991,7 +991,7 @@ echo ---Fertig!-----
 <a name="x66"></a>   
 
 ## 6.6 Skript f&uuml;r den Modulstart
-Das folgende Windows-Skript [`m13_start.md`](/software/mqtt/batch/m13_start.md) bewirkt, dass (z.B. beim Modulstart) die Dreiwegweiche auf rechts gestellt und der Fahrstrom im Abstellgleis sowie der Entkuppler abgeschaltet sind.   
+Das folgende Windows-Skript [`m13_start.bat`](/software/mqtt/batch/m13_start.bat) bewirkt, dass (z.B. beim Modulstart) die Dreiwegweiche auf rechts gestellt und der Fahrstrom im Abstellgleis sowie der Entkuppler abgeschaltet sind.   
 ```   
 @echo off
 setlocal enabledelayedexpansion

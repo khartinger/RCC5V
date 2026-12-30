@@ -1,4 +1,4 @@
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Last modified: 2026-02-22 <a name="up"></a><br>   
 <h1>Wi-Fi for RasPi with many ESP32s</h1>
 <a href="LIESMICH.md">==> Deutsche Version</a>&nbsp; &nbsp; &nbsp; 

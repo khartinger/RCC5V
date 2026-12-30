@@ -1,4 +1,4 @@
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Letzte &Auml;nderung: 21.11.2025 <a name="up"></a><br>   
 <h1>Staubabdeckung f&uuml;r Modelleisenbahn-Module</h1>
 <a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
@@ -125,7 +125,7 @@ Vor dem Bohren der Deckplatte m&uuml;ssen die Front- und Hintergrundplatte an de
 ![Montierte Front- und Hintergrundplatte](./images/300_m14_front_backpanel1.png "Montierte Front- und Hintergrundplatte")   
 _Bild 7: Montierte Front- und Hintergrundplatte_   
 
-Mit Abstandshaltern bzw. der ["Klammer265"](/fab/3d/LIESMICH.md#x90) sollte der innere Abstand der Front- und Hintergrundplatte auf 25 cm fixiert werden. Danach wird die Deckplatte vorsichtig aufgelegt und genau ausgerichtet.   
+Mit Abstandshaltern bzw. der ["Klammer265"](/fab/3d/LIESMICH.md#x120) sollte der innere Abstand der Front- und Hintergrundplatte auf 25 cm fixiert werden. Danach wird die Deckplatte vorsichtig aufgelegt und genau ausgerichtet.   
 Zuerst wird links vorne eine 0,8 mm Bohrung mit 15 mm Abstand vom Rand (mittig in der 5 mm "breiten" Plexiglasplatte) gesetzt. Die Gesamttiefe der Bohrung sollte ca. 13 bis 15 mm betragen. Nach dem Bohren wird sofort ein Gleisnagel in das Loch gedr&uuml;ckt, um die Position der Deckplatte zu fixieren.   
 
 ![Bohrung mit Gleisnagel](./images/300_m14_hole_with_track_nail1.png "Bohrung mit Gleisnagel")   

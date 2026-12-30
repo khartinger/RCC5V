@@ -7,9 +7,11 @@ Stand: 7.10.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 </td></tr></table>
 
 <a name="x10"></a>   
+<a name="x11"></a>   
 
 # 1. Einleitung
 ## 1.1 &Uuml;bersicht
+<a name="TableOfContents"></a>
 Auf dieser Seite wird - nach einigen allgemeinen Hinweisen zu Bl&ouml;cken - das Herstellen folgender Bl&ouml;cke beschrieben:   
 * [Block Zweiwegweiche (W2)](#x20)   
 * [Block Dreiwegweiche (W3)](#x30)   

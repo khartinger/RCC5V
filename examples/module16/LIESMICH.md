@@ -13,12 +13,11 @@ Stand: 18.10.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 
 &nbsp;   
 ---  
+<!-- ..ToDo.. --- In Arbeit --- ..ToDo.. --- In Arbeit ---  
 ---  
-# --- ..ToDo.. --- In Arbeit --- ..ToDo.. --- In Arbeit ---  
----  
-
 ![Modul M16](./images/300_m16_Gleis_montiert1.png "Modul M16")   
 _Bild: Rahmen mit Grundplatte und Gleis_   
+-->
 
 <a name="TableOfContents"></a>   
 ##  Inhalt
@@ -173,11 +172,15 @@ Siehe dazu auch [https://github.com/khartinger/RCC5V/blob/main/info/dust_cover/L
 
 ## 2.3 Elektrische Komponenten
 ### 2.3.1 P20-Anschluss
-Als Anschluss für eine 20-polige Flachbandkabel-Buchse ("P20") wird das Board `CON_20_2x_2x6pol_R_V2` verwendet.  
 
+Als Anschluss für 20-polige Flachbandkabel-Buchsen ("P20") wird das Board `CON_20_2x_2x6pol_R` verwendet.  
+
+<!-- ..TODO.. Bild ergänzen
 ![rcc7_CON_20_2x_2x6pol_R_V2_assembled](/images/300_rcc7_CON_20_2x_2x6pol_R_V2_assembled.png "rcc7_CON_20_2x_2x6pol_R_V2_assembled")   
+-->
 
-Der Bau ist [hier](https://github.com/khartinger/RCC5V/blob/main/fab/rcc7_p20/LIESMICH.md#x32) beschrieben.  
+Der Bau ist [hier](https://github.com/khartinger/RCC5V/blob/main/fab/rcc7_p20/LIESMICH.md#x23) beschrieben.  
+
 
 ### 2.3.2 P20-Sub-D-Umsetzer
 Zum Umsetzen von P20 auf Sub-D-Stecker wird das Board `CON_20_2x_2xSubD` verwendet.  
@@ -432,7 +435,10 @@ Dieser Test dient zur Kontrolle, ob der Modul zu bereits bestehenden Modulen daz
 
 ## 7.1 Minimale Landschaftsgestaltung
 Die einfachste "Landschaftsgestaltung" besteht darin, den Rand der Gleise einzuschottern und das Gel&auml;nde mit gr&uuml;ner Farbe zu bemalen. Nimmt man verschiedene Gr&uuml;n- und Gelbt&ouml;ne, so ist das Ergebnis durchaus brauchbar.   
-![M15: Bemalte Grundplatte](./images/300_m15_painted.png "M15: Bemalte Grundplatte")   
+
+<!-- TODO: Bild ergänzen!
+![M16: Bemalte Grundplatte](./images/300_m16_painted.png "M16: Bemalte Grundplatte")   
+-->
 
 Im n&auml;chsten Schritt k&ouml;nnte man Grasflocken und B&auml;ume aufbringen oder Gebäude etc. hinzuf&uuml;gen. Das &Uuml;bermalen der gr&uuml;nen Farbe ist dabei kein Problem....   
 

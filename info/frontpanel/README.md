@@ -1,4 +1,4 @@
-<table><tr><td><img src="../../images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Last modified: 2025-01-07 <a name="up"></a><br>   
 <h1>Design of the front side of a module</h1>
 <a href="LIESMICH.md">==> Deutsche Version</a>&nbsp; &nbsp; &nbsp; 
@@ -16,7 +16,7 @@ The 1.54-inch display is a special case. It is used to display various informati
 * Explanations about the module (at startup),   
 * Use of a WLAN and the MQTT base topic,   
 * components used and their DCC addresses.   
-Information on installation can be found [at the end of this text](#30).
+Information on installation can be found [at the end of this text](#x30).
 
 # Arrangement of the switch blocks   
 Switching blocks have a size of 41 x 41 mm² with a depth of approx. 39 mm. Assuming a distance of 9 mm between the blocks, this results in a __switching block distance of 50 mm__.   

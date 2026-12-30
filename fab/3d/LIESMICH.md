@@ -1,4 +1,4 @@
-<table><tr><td><img src="../../images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Letzte &Auml;nderung: 31.3.2025 <a name="up"></a><br>   
 <h1>3D Daten</h1>
 <a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
@@ -112,7 +112,7 @@ __Freecad-Datei__: [Bohrhilfe_klein_251114.FCStd](/fab/3d/Bohrhilfe_klein_251114
 _Bild 13: Hilfswerkzeug Bohrhilfe klein 0,8 mm_   
 
 # Leerer Vorderteil eines 25 cm-Moduls
-__Freecad-Datei__: [Rahmen_Front_S__230mm_261008.FCStd](/fab/3d/Rahmen_Front_S__230mm_261008.FCStd)   
+__Freecad-Datei__: [Rahmen_Front_S__230mm_261011.FCStd](/fab/3d/Rahmen_Front_S__230mm_261011.FCStd)   
 ![Rahmen_Front_S__230mm_261008](/images/3d/300_Rahmen_Front_S__230mm_261008.png "Rahmen_Front_S__230mm_261008")   
 _Bild 14: Leerer Vorderteil eines 25 cm-Moduls_   
 

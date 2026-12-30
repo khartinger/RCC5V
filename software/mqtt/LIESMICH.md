@@ -1,4 +1,4 @@
-<table><tr><td><img src="../../images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 Letzte &Auml;nderung: 1.5.2025 <a name="up"></a><br>   
 <h1>MQTT-Nachrichten f&uuml;r das RCC-System</h1>
 <a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
