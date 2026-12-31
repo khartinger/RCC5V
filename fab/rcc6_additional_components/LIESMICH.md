@@ -91,7 +91,7 @@ Die **grüne LED** soll leuchten,
 
 Leuchten die grüne und rote LED gemeinsam, so ergibt das die LED-Farbe **orange**.
 
-![rcc6_RGY_LED_V1B_circuit](/images/300_rcc6_RGY_LED_V1B_circuit_V2.png "rcc6_RGY_LED_V1B_circuit")   
+![rcc6_RGY_LED_circuit_B2](/images/300_rcc6_RGY_LED_circuit_V2.png "rcc6_RGY_LED_circuit_V2")   
 
 Die Ansteuerung der Platine erfolgt über die Signale **TVn** (J1-Pin 7) und **FREn** (J1-Pin 8):   
 - Beide Eingänge offen:  

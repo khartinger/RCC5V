@@ -15,6 +15,7 @@ The following add-on boards are helpful and are described on this page:
 * [Double traction current switch (CON_2xIO)](#x70)   
 * [Distributor board from 10-pin cable to pins (CON_10pol_2x4)](#x80)   
 * [Old distributor board from 10-pin cable to pins (CON_10pol_PIN)](#x90)   
+* [Quad converter from 10-pin ribbon cable to 2x4-pin (CON_4x10pol_io16)](#x100)  
 
 <a name="x20"></a>   
 
@@ -193,7 +194,7 @@ This circuit board simplifies the connection of traction current switches. It co
 ![CON_2xIO_V1](/images/200_CON_2xIO_V1.png "CON_2xIO_V1") &nbsp; ![CON_2xIO_V2](/images/200_CON_2xIO_V2.png "CON_2xIO_V2")   
 _Figure 15: The assembled “CON_2xIO” board V1 (left) and V2 (right)_   
 
-![CON_2xIO_circuit](/images/200_CON_2xIO_circuit.png "CON_2xIO_circuit")   
+![CON_2xIO_circuit_V1](/images/200_CON_2xIO_V1_circuit.png "CON_2xIO_circuit_V1")   
 _Figure 16: Circuit diagram of the “CON_2xIO” board_   
 
 ![Print 2x traction current connection V1](/images/pcb_f/PCB_F_CON_2xIO_V1.png "Print 2x traction current connection V1") &nbsp; ![Print 2x traction current connection V2](/images/pcb_f/PCB_F_CON_2xIO_V2.png "Print 2x traction current connection V2")   
@@ -277,5 +278,12 @@ _*Link to the KiCad files*_: [/fab/kicad/CON_10pol_PIN_V2](/fab/kicad/CON_10pol_
 ### Assembly   
 1. pin headers J2 to J5   
 2. tub connector J1   
+
+[To the top of the page](#up)   
+<a name="x90"></a>   
+
+# 10. Quad converter from 10-pin ribbon cable to 2x4-pin (CON_4x10pol_io16)
+![Quad converter 10-pin](/images/pcb_f/PCB_F_CON_4x10pol_io16_V1.png "Quad converter 10-pin")   
+_Fig. ..: PCB quad converter from 10-pin ribbon cable to 2x4-pin_
 
 [To the top of the page](#up)   

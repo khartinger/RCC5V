@@ -32,7 +32,7 @@ Speziell die elektrische Verdrahtung der Komponenten muss bekannt sein und in de
 
 Das folgende _Bild 1_ veranschaulicht nochmals diese Daten.   
 
-![circuit_rcc_demo1](../../images/480_rcc_demo1_i2c_circuit.png "circuit_rcc_demo1")   
+![circuit_rcc_demo1](../../../images/480_rcc_demo1_i2c_circuit.png "circuit_rcc_demo1")   
 _Bild 1: Verdrahtung des Beispiels `rcc_demo1`_   
 
 Das Listing zeigt die Konfigurationsdatei f&uuml;r das Demo-Programm __mit Zeilennummern__. Danach wird erkl&auml;rt, welche Zeilen angepasst werden m&uuml;ssen.   

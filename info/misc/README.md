@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="./images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
 <h1>Miscellaneous</h1><b><big>Small Tools and Utilities for Module Construction</big></b><br>  
 Last modified: 2026-12-30    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Table Of Contents</a>&nbsp; &nbsp; &nbsp; &nbsp;

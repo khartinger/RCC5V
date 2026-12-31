@@ -1,9 +1,10 @@
-<table><tr><td><img src="./images/Logo_96.png"></img></td><td>
-Letzte &Auml;nderung: 22.2.2026 <a name="up"></a><br>   
-<h1>WLAN f&uuml;r RasPi mit vielen ESP32</h1>
-<a href="#TableOfContents">==> Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp;  &nbsp; 
-<a href="m4h04_RasPi_WLAN_e.md">==> English version</a>
-</td></tr></table>   
+<a name="up"></a>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<h1>WLAN mit RasPi und vielen ESP32</h1><b><big>Raspberry Pi im Einsatz mit zusätzlichen Access Points</big></b><br>  
+Stand: 22.2.2026    &nbsp; &nbsp; &nbsp; &nbsp;
+<a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;
+<a href="README.md">→ English version</a>
+</td></tr></table>
 
 # Einleitung
 Ein Raspberry Pi (RasPi) kann wegen seiner beschr&auml;nkten Kapazit&auml;ten &uuml;ber sein WLAN etwa sieben ESP32 gleichzeitig bedienen. Das ist oft genug, allerdings möchte man manchmal weitere ESP32 betreiben, die zus&auml;tzlich noch &uuml;ber einen grö&szlig;eren Bereich verstreut sind.   
