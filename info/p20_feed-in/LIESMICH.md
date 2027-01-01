@@ -10,7 +10,7 @@ Stand: 7.10.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 
 ## Worum geht es?
 
-Gemäß [NEM 908](https://github.com/khartinger/RCC5V/tree/main/info/con_NEM908/LIESMICH.md) werden Eisenbahn-Module über 10- bis 13-polige Kabel und 25-polige Sub-D-Buchsen miteinander verbunden. Die Verbindung erfolgt durch die Seitenteile der Module.
+Gemäß [NEM 908](https://github.com/khartinger/RCC5V/blob/main/info/con_NEM908/LIESMICH.md) werden Eisenbahn-Module über 10- bis 13-polige Kabel und 25-polige Sub-D-Buchsen miteinander verbunden. Die Verbindung erfolgt durch die Seitenteile der Module.
 
 ### Nachteile
 
