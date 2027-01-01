@@ -32,7 +32,7 @@ The electrical wiring of the components in particular must be known and mapped i
 
 The following _Figure 1_ illustrates this data again.   
 
-![circuit_rcc_demo1a](../../images/480_rcc_demo1a_i2c_circuit.png "circuit_rcc_demo1a")   
+![circuit_rcc_demo1a](../../images/480_rcc_demo1_i2c_circuit.png "circuit_rcc_demo1a")   
 _Figure 1: Wiring of the example `rcc_demo1a`_   
 
 The listing shows the configuration file for the demo program __with line numbers__. It then explains which lines need to be adapted.   

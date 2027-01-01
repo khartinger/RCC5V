@@ -11,7 +11,10 @@ Stand: 21.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 # 1. Übersicht über `rcc_demo1m`
 Der Quellcode des Demo-Programms `rcc_demo1m` ist modular aufgebaut und besteht aus vielen Dateien:  
 
-![Software demo1m overview](/images/480_sw_demo1m_overview.png "Software demo1m overview")  
+![Software demo1m overview](/images/480_sw_demo2_overview.png "Software demo1m overview")  
+<!-- lokaler Link...
+![Software demo1m overview](./images/480_sw_demo1m_overview.png "Software demo1m overview")  
+-->
 
 ℹ️ **Beachte:** Bei einem Standard-Projekt ohne spezielle Features müssen lediglich die beiden Konfigurationsdateien `rcc_config.h` und `rcc_demo1m_text.h` angepasst werden.
 

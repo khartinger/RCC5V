@@ -154,8 +154,10 @@ Die Stromversorgung und alle Ein- und Ausgangssignale befinden sich an der Stift
 Bild der Platine "`RCC_RGY_LED_V1B`":   
 ![Platine RCC_RGY_LED_V1B](/images/pcb_f/PCB_F_RCC_RGY_LED_V1B.png "Platine RCC_RGY_LED_V1B")   
 
+<!-- ..ToDo.. Bild einfügen
 Best&uuml;ckte Platine "`RCC_RGY_LED_V1B`"   
 ![Bestückte Platine RCC_RGY_LED_V1B](/images/300_RCC_RGY_LED_V1B_assembled.png "Bestückte Platine RCC_RGY_LED_V1B")   
+-->
 
 ### St&uuml;ckliste   
 
@@ -200,8 +202,10 @@ __*[3]*__ Widerstand R2: **3,9 k&Omega;** (oder 4,7 k&Omega;) bei drei Duo-LEDs,
 
 4. NUR wenn Taster verwendet werden: 10 mm-Tasterkn&ouml;pfe SW1, SW2 eventuell verl&auml;ngern durch Aufkleben mit Sekundenkleber auf 7 mm-Tasterkn&ouml;pfe.   
 
+<!-- ..ToDo.. Bild einfügen
 Bauteile der Platine "RCC_RGY_LED_V1B"   
 ![RCC_RGY_LED_V1B_parts](/images/300_RCC_RGY_LED_V1B_parts.png "RCC_RGY_LED_V1B_parts")   
+-->
 
 ### Best&uuml;ckungsvorgang    
 **Lötseite** (!):  
@@ -293,8 +297,10 @@ __*[3]*__ Widerstand R2: **3,9 k&Omega;** (oder 4,7 k&Omega;) bei drei Duo-LEDs,
 
 4. NUR wenn Taster verwendet werden: 10 mm-Tasterkn&ouml;pfe SW1, SW2 eventuell verl&auml;ngern durch Aufkleben mit Sekundenkleber auf 7 mm-Tasterkn&ouml;pfe.   
 
+<!-- ..ToDo.. Bild einfügen
 Bauteile der Platine "RCC_RGY_LED_V1M"   
 ![RCC_RGY_LED_V1M_parts](/images/300_RCC_RGY_LED_V1M_parts.png "RCC_RGY_LED_V1M_parts")   
+-->
 
 ### Best&uuml;ckungsvorgang    
 **Lötseite** (!):  

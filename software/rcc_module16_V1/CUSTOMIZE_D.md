@@ -5,7 +5,7 @@ Letzte &Auml;nderung: 4.1.2026 <a name="up"></a><br>
 </td></tr></table>   
 
 # Einleitung
-F&uuml;r viele Eins&auml;tze des RCC-Systems reicht es, in der [Konfigurationsdatei `src/dcc_config.h`](#x20) die verwendeten Komponenten und ihre Verdrahtung anzugeben sowie den Text der Informationsseiten beim Programmstart in der [Datei `src/rcc_demo2.text.h`](#x30) anzupassen.   
+F&uuml;r viele Eins&auml;tze des RCC-Systems reicht es, in der [Konfigurationsdatei `src/dcc_config.h`](#x20) die verwendeten Komponenten und ihre Verdrahtung anzugeben sowie den Text der Informationsseiten beim Programmstart in der [Datei `src/rcc_demo2_text.h`](#x30) anzupassen.   
 Das Steuerprogramm `rcc_demo2.cpp` muss im Normalfall nicht ver&auml;ndert werden. Falls man die Steuerung erweitern m&ouml;chte, so findet man eine detaillierte Beschreibung der Demo-Software unter [/software/rcc_demo2/DETAILS_D.md](/software/rcc_demo2/DETAILS_D.md).   
 
 <a name="x20"></a>   
@@ -30,10 +30,12 @@ Speziell die elektrische Verdrahtung der Komponenten muss bekannt sein und in de
 * 1x Fahrstromschalter (Name "DT", DCC-Adresse 41) an Pin 6 der I²C-Expander   
 * 1x Blinklicht (Name "BL", DCC-Adresse 51) an Pin 7 der I²C-Expander   
 
+<!-- ..ToDo..
 Das folgende _Bild 1_ veranschaulicht nochmals diese Daten.   
 
-![circuit_rcc_demo2](../../images/480_rcc_demo2_i2c_circuit.png "circuit_rcc_demo2")   
+![circuit_rcc_demo2](/images/480_rcc_demo2_i2c_circuit.png "circuit_rcc_demo2")   
 _Bild 1: Verdrahtung des Beispiels `rcc_demo2`_   
+-->
 
 Das Listing zeigt die Konfigurationsdatei f&uuml;r das Demo-Programm __mit Zeilennummern__. Danach wird erkl&auml;rt, welche Zeilen angepasst werden m&uuml;ssen.   
 
