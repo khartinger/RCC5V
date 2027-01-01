@@ -30,10 +30,12 @@ The electrical wiring of the components in particular must be known and mapped i
 * 1x traction current switch (name “DT”, DCC address 41) on pin 6 of the I²C expander   
 * 1x flashing light (name “BL”, DCC address 51) on pin 7 of the I²C expander   
 
+<!-- ..ToDo.. 
 The following _Figure 1_ illustrates this data again.   
 
 ![circuit_rcc_demo2](../../images/480_rcc_demo2_i2c_circuit.png "circuit_rcc_demo2")   
 _Figure 1: Wiring of the example `rcc_demo2`_   
+-->
 
 The listing shows the configuration file for the demo program __with line numbers__. It then explains which lines need to be adapted.   
 

@@ -105,7 +105,7 @@ Zum Bau des Moduls werden folgende Gleise und Zubeh&ouml;r ben&ouml;tigt:
 
 Gesamtkosten Juni 2025: ca. 392 Euro   
 
-Preise unter anderem von der [Webseite der Fa. Fleischmann](https://www.fleischmann.de/fde/produkte/gleise.html?_=1749922164452&p=4&verfuegbarkeit_status=41%2C42%2C45).   
+Preise unter anderem von der [Webseite der Fa. Fleischmann](https://www.fleischmann.de/fde/produkte/gleise.html).   
 
 Zus&auml;tzlich eventuell Fleischmann Gleisschotter 9479 (9,90 Euro), falls die Gleise eingeschottert werden sollen.   
 
