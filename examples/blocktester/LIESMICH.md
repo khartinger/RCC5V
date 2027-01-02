@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 <h1>RCC-Blocktester</h1><b><big> Aufbau eines Testsystems für RCC-Komponenten (Steuerblöcke)</big></b><br>  
 Stand: 4.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

@@ -1,4 +1,4 @@
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 Last modified: 2026-04-05 <a name="up"></a><br>   
 <h1>Model Railway Module Terminology German - English</h1>
 <i>Created with assistance from ChatGPT (OpenAI), April 2026.</i>   

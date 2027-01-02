@@ -1,6 +1,6 @@
 
 <a name="up"></a>
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 <h1>20-polige Verbindungskabel</h1><b><big>RCC7: Flachbandkabel statt Sub-D-Kabel</big></b><br>  
 Stand: 27.10.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

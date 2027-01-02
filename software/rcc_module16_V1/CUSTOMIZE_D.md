@@ -1,4 +1,4 @@
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 Letzte &Auml;nderung: 4.1.2026 <a name="up"></a><br>   
 <h1>Anpassen des Demo-Programms an eigene Bed&uuml;rfnisse</h1>
 <a href="/software/rcc_demo2/CUSTOMIZE_E.md">==> English version</a>&nbsp; &nbsp; &nbsp; 

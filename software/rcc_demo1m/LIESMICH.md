@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 <h1>RCC Demo-Software rcc_demo1m</h1><b><big>Überblick über die Demo-Software 1 zum Steuern von Modellbahn-Komponenten</big></b><br>  
 Stand: 21.11.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

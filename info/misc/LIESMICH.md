@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 <h1>Verschiedenes</h1><b><big>Kleine Hilfsmittel zum Modulbau</big></b><br>  
 Stand: 30.12.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

@@ -1,4 +1,4 @@
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 Letzte &Auml;nderung: 5.2.2025 <a name="up"></a><br>   
 <h1>Modul 12</h1>
 <a href="/software/rcc_demo1/CUSTOMIZE_E.md">==> English version</a>&nbsp; &nbsp; &nbsp; 

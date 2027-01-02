@@ -1,5 +1,5 @@
 <a name="up"></a>
-<table><tr><td><img src="/images/RCC5V_Logo_96.png"></img></td><td>
+<table><tr><td><img src="/images/RCC5V_Logo_96.png" alt="RCC5V Logo"></td><td>
 <h1>Modul 15: P20-Sub-D-Einspeisung</h1><b><big>Mini-Modul mit Fahrstrom-Einspeisung über Flachbandkabel oder Sub-D-Stecker</big></b><br>  
 Stand: 14.10.2026    &nbsp; &nbsp; &nbsp; &nbsp;
 <a href="#TableOfContents">→ Inhaltsverzeichnis</a>&nbsp; &nbsp; &nbsp; &nbsp;

@@ -1,5 +1,5 @@
 <table><tr><td><img src="./images/RCC5V_Logo_96.png
-"></img></td><td>
+" alt="RCC5V Logo"></td><td>
 Letzte &Auml;nderung: 16.3.2025 <a name="up"></a><br>   
 <h1>Umbau des Moduls M01 "Gleis 1 auf 2 mit G&uuml;terschuppen (2010)"</h1>
 <a href="README.md">==> English version</a>&nbsp; &nbsp; &nbsp; 
